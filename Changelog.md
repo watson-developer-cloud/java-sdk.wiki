@@ -1,3 +1,9 @@
+## Version 3.9.0
+
+_2017-08-27_
+
+* Fix: okHttp error when running in an IBM-JDK
+
 ## Version 3.8.0
 
 _2017-04-24_
