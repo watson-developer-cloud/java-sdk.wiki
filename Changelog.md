@@ -1,3 +1,18 @@
+## Version 3.9.1
+
+_2017-08-29_
+
+
+ * Fix: [#764](https://github.com/watson-developer-cloud/java/issues/764) [visual-recognition] Adding an image does not return the added image
+ * Fix: [#763](https://github.com/watson-developer-cloud/java/issues/763) [visual-recognition] Metadata not added to images
+ * Fix: [#756](https://github.com/watson-developer-cloud/java/issues/756) [language-translator] readme example is outdated
+ * Fix: [#754](https://github.com/watson-developer-cloud/java/issues/754) [speech-to-text] websockets - Getting 500 Server Error while trying to recognize using custom model and websockets
+ * Fix: [#752](https://github.com/watson-developer-cloud/java/issues/752) [speech-to-text] Getting RuntimeException: Malformed GUID: 'en-US_BroadbandModel' when using STT in Frankfurt and customizationID
+ * Fix: [#736](https://github.com/watson-developer-cloud/java/issues/736) Integration test testUserAgent failing
+ * Fix: [#733](https://github.com/watson-developer-cloud/java/issues/733) Wrong code example in Language Translator
+ * Fix: [#727](https://github.com/watson-developer-cloud/java/issues/727) [Speech-to-Text] Stops in seconds for websocket transcription
+
+
 ## Version 3.9.0
 
 _2017-08-27_
