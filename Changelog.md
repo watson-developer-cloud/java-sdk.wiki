@@ -1,8 +1,56 @@
+## Version 4.0.0
+
+_2017-09-20_
+
+Version 4.0 introduces the use of automated SDK generation.
+
+Services that are **not affected** in this release:
+
+ * Speech to Text
+ * Text to Speech
+ * Retrieve and Rank
+ * Document Conversion
+ * Tradeoff Analytics
+
+Services that are **affected** in this release:
+
+ * Discovery
+ * Conversation
+ * Natural Language Understanding
+ * Tone Analyzer
+ * Language Translator
+ * Personality Insights
+ * Visual Recognition
+
+Upon upgrading the SDK, follow the migration guide [here](LINK). 
+
+### SDK Generation
+
+Most changes in this release broadly affect all of the newly-generated services. Those general changes, as well as any service-specific changes, are as follows:
+
+#### General Changes Related to Auto-Generation
+
+- `Options` classes have been added services to handle request customization
+- Some classes now support arbitrary reponse that can be accessed on the object as a `HashMap<String, Object>`
+- Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream`
+
+#### Discovery
+
+- Delete methods no longer return response objects
+- Add support for the `passages` parameter when making queries
+- Various classes have had reponse properties set to read-only
+
+#### Conversation
+
+- Add Dialog Node support
+
+#### Natural Language Understanding
+
+- Add support for the `limitTextCharacters` parameter when making a GET or POST request to the `analyze` endpoint
+
 ## Version 3.9.1
 
 _2017-08-29_
-
-
 
  * Fix: [visual-recognition] Adding an image does not return the added image [#764](https://github.com/watson-developer-cloud/java/issues/764)
  * Fix: [visual-recognition] Metadata not added to images [#763](https://github.com/watson-developer-cloud/java/issues/763)
