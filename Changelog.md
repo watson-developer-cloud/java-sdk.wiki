@@ -22,7 +22,7 @@ Services that are **affected** in this release:
  * Personality Insights
  * Visual Recognition
 
-Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/java-sdk/wiki/Migration). 
+Breaking changes in these notes will be labeled accordingly. Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/java-sdk/wiki/Migration). 
 
 ### SDK Generation
 
@@ -30,15 +30,15 @@ Most changes in this release broadly affect all of the newly-generated services.
 
 #### General Changes Related to Auto-Generation
 
-- `Options` classes have been added services to handle request customization
+- `Options` classes have been added services to handle request customization - *breaking*
 - Some classes now support arbitrary reponse that can be accessed on the object as a `HashMap<String, Object>`
-- Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream`
+- Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream` - *breaking depending on method*
 
 #### Discovery
 
-- Delete methods no longer return response objects
+- Delete methods no longer return response objects - *breaking*
 - Add support for the `passages` parameter when making queries
-- Various classes have had reponse properties set to read-only
+- Various classes have had reponse properties set to read-only - *breaking*
 
 #### Conversation
 
