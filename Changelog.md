@@ -33,6 +33,7 @@ Most changes in this release broadly affect all of the newly-generated services.
 -  (**breaking**) `Options` classes have been added services to handle request customization
 - Some classes now support arbitrary reponse that can be accessed on the object as a `HashMap<String, Object>`
 - (**breaking depending on method**) Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream`
+- Parameters and properties defined as `enum`s in the API definition are declared with the underlying datatype in the SDK, for better forward compatibility.  Where appropriate, the `enum` values are declared as constants to provide guidance to the developer and reduce the opportunity for typos.
 
 #### Discovery
 
