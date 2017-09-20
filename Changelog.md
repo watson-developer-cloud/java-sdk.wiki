@@ -30,15 +30,15 @@ Most changes in this release broadly affect all of the newly-generated services.
 
 #### General Changes Related to Auto-Generation
 
-- `Options` classes have been added services to handle request customization - *breaking*
+-  (**breaking**) `Options` classes have been added services to handle request customization
 - Some classes now support arbitrary reponse that can be accessed on the object as a `HashMap<String, Object>`
-- Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream` - *breaking depending on method*
+- (**breaking depending on method**) Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream`
 
 #### Discovery
 
-- Delete methods no longer return response objects - *breaking*
+- (**breaking**) Delete methods no longer return response objects
 - Add support for the `passages` parameter when making queries
-- Various classes have had reponse properties set to read-only - *breaking*
+- (**breaking**) Various classes have had reponse properties set to read-only
 
 #### Conversation
 
