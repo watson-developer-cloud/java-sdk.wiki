@@ -22,7 +22,7 @@ Services that are **affected** in this release:
  * Personality Insights
  * Visual Recognition
 
-Upon upgrading the SDK, follow the migration guide [here](LINK). 
+Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/java-sdk/wiki/Migration). 
 
 ### SDK Generation
 
