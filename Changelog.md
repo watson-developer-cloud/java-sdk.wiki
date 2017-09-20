@@ -2,7 +2,7 @@
 
 _2017-09-20_
 
-Version 4.0 introduces the use of automated SDK generation.
+Version 4.0 introduces automatically generated service classes for several services.
 
 Services that are **not affected** in this release:
 
