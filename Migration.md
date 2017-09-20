@@ -1,5 +1,5 @@
 # Java 4.0 Release Migration Guide:
-This guide will highlight the major, breaking changes in the SDK and how to update your code accordingly.
+This guide will highlight the major changes in the SDK and how to update your code accordingly. **All changes in this guide are breaking changes unless otherwise specified.**
 
 The following services are now being generated programmatically:
 
@@ -40,6 +40,7 @@ Counterexample response = service.createCounterexample(createOptions).execute();
 This pattern should now be consistent across all of the listed services at the top of this guide, generally with "options' classes being split into "create", "update", "delete", etc.
 
 #### Handling Dynamic Object Properties
+*This is not a breaking change.*
 
 Some objects returned by Watson services can have dynamic properties attached to them which are unspecified in the API reference and based on application-specific conditions. These can now be handled in classes which extend `DynamicModel`. Here is an example of this in the Conversation service:
 
@@ -54,6 +55,7 @@ String dynamicProperty = (String) context.get("dynamicStringProperty");
 Classes extending `DynamicModel` are backed by a `HashMap<String, Object>` and can therefore be treated as such for the purposes of handling these dynamic properties.
 
 #### `InputStream` File Parameters
+*Whether this is a breaking change or not will depend on the specific method.*
 
 Previously, methods which accepted files did so using the `File` type. This is still supported in some methods, but the preferred standard in the generated services is to accept an `InputStream` with the option of also specifying the content type and/or the name. As files can also be converted to an `InputStream`, this adds flexibility to what kind of data can be passed to our services.
 
