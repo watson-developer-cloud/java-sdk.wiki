@@ -89,6 +89,9 @@ ClassifyOptions options = new ClassifyOptions.Builder()
 ClassifiedImages result = service.classify(options).execute();
 ```
 
+#### Removed Deprecated Services
+Dialog, Language Translation, and Personality Insights v2 have been completely removed from this version of the SDK.
+
 ## Discovery
 
 #### Delete Method Response
@@ -112,3 +115,7 @@ discovery.deleteDocument(deleteOptions).execute();
 ```
 
 The response code will give information as to whether a request failed or not.
+
+## Conversation
+
+The main Conversation service class has been renamed from "ConversationService" to "Conversation" to be more consistent with the naming convention of the other services.
