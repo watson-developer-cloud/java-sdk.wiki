@@ -34,6 +34,7 @@ Most changes in this release broadly affect all of the newly-generated services.
 - Some classes now support arbitrary reponse that can be accessed on the object as a `HashMap<String, Object>`
 - (**breaking depending on method**) Add support for `InputStream` parameters when dealing with files. `Content-Type` or `filename` can be specified along with `InputStream`
 - Parameters and properties defined as `enum`s in the API definition are declared with the underlying datatype in the SDK, for better forward compatibility.  Where appropriate, the `enum` values are declared as constants to provide guidance to the developer and reduce the opportunity for typos.
+- (**breaking**) Completely removed deprecated Dialog, Language Translation, and Personality Insights v2 services
 
 #### Discovery
 
@@ -43,6 +44,7 @@ Most changes in this release broadly affect all of the newly-generated services.
 
 #### Conversation
 
+- (**breaking**) Rename service class from "ConversationService" to "Conversation"
 - Add Dialog Node support
 
 #### Natural Language Understanding
