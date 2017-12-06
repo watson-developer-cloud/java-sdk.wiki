@@ -1,3 +1,65 @@
+## Version 4.1.0
+
+_2017-12-06_
+
+#### General
+ * Fix: Getting/setting dynamic properties now works properly
+ * New: Service URL is now set through JDNI automatically
+
+#### Conversation
+ * New: `listAllLogs()` method added, along with the associated `ListAllLogsOptions` model
+ * New: `language` and `workspaceId` properties added to `LogExport` model
+ * New: `credentials` property added to `DialogNodeAction` model
+ * New: `valueType` and `patterns` properties added to `Value`, `CreateValue`, and `ValueExport` models
+
+#### Discovery
+ * New: `federatedQuery()` method added, along with the associated `FederatedQueryOptions` model
+ * New: `federatedQueryNotices()` method added, along with the associated `FederatedQueryNoticesOptions` model
+ * New: `listFields()` method added, along with the associated `ListFieldsOptions` model
+ * New: `listTrainingExamples()` method added, along with the associated `ListTrainingExamplesOptions` model
+ * New: `queryEntities()` method added
+ * New: `queryRelations()` method added
+ * New: `CollectionUsage` model
+ * New: `MemoryUsage` model
+ * New: `QueryEntities` model
+ * New: `QueryEntitiesEntity` model
+ * New: `QueryEntitiesContext` model
+ * New: `QueryEntitiesResponse` model
+ * New: `QueryRelations` model
+ * New: `QueryRelationsEntity` model
+ * New: `QueryRelationsFilter` model
+ * New: `QueryFilterType` model
+ * New: `QueryRelationsResponse` model
+ * New: `QueryRelationsRelationship` model
+ * New: `QueryRelationsArgument` model
+ * New: `percentUsed`, `total`, `used`, and `totalBytes` properties added to `DiskUsage` model
+ * New: `collections` and `memoryUsage` properties added to `IndexCapacity` model
+ * New: `collectionId` and `resultMetadata` properties added to `QueryResult` model
+
+#### Natural Language Understanding
+ * New: `EntityMention` model
+ * New: `DisambiguationResult` model
+ * New: `Feed` model
+ * New: `textCharacters` and `textUnits` properties added to `Usage` model
+ * New: `mentions` property added to `EntitiesOptions` model
+ * New: `mentions` and `disambiguation` properties added to `EntitiesResult` model
+ * New: `target` property added to `SentimentOptions` model
+ * New: `target` property added to `EmotionOptions` model
+ * New: `modelId` property added to `DeleteModelOptions` model
+ * New: `feeds` and `image` properties added to `MetadataResult` model
+
+#### Personality Insights
+ * New: `children` and `significant` properties added to `Trait` model
+
+#### Tone Analyzer
+ * New: `tones` and `warning` properties added to `DocumentAnalysis` model
+ * New: `tones` property added to `SentenceAnalysis` model
+ * New: `warning` property added to `UtteranceAnalyses` model
+ * New: `error` property added to `UtteranceAnalysis` model
+
+#### Visual Recognition
+ * Fix: Erroneously named `FaceFaceLocation` renamed to `FaceLocation`  
+
 ## Version 4.0.0
 
 _2017-09-21_
