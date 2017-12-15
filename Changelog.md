@@ -1,3 +1,22 @@
+## Version 4.2.0
+
+_2017-12-15_
+
+#### Discovery
+  - Fix: Adding/updating configuration parsing problems noted [here](https://github.com/watson-developer-cloud/java-sdk/issues/826)
+  - New: Enrichments have been changed. `EnrichmentOptions` now has parameters of new model types, namely:
+    - `NluEnrichmentCategories`
+    - `NluEnrichmentEmotion`
+    - `NluEnrichmentEntities`
+    - `NluEnrichmentFeatures`
+    - `NluEnrichmentKeywords`
+    - `NluEnrichmentRelations`
+    - `NluEnrichmentSemanticRoles`
+    - `NluEnrichmentSentiment`
+
+#### Personality Insights
+  - Fix: Add `getProfileAsCSV()` method which had been mistakenly deleted back in v4.0.0
+
 ## Version 4.1.0
 
 _2017-12-06_
