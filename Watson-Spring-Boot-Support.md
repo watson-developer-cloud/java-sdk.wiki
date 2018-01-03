@@ -105,6 +105,10 @@ First we add the dependency into our `build.gradle`.
 compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.2.1'
 ```
 
+(Until watson-spring-boot is officially published in Maven Central,
+you have to build it locally and add `mavenLocal()` to the `repositories`
+section of `build.gradle`.)
+
 Next we open up the `src/main/resources/application.properties` file,
 which is initially empty, and add the properties for our instance of the
 Discovery service.
@@ -162,7 +166,14 @@ that match the query string.
 Here we simply extract the title of each of these articles and return these
 in the response.
 
-To see this in action, we make a request to our application like the following:
+To see this in action, start the app 
+(from within your IDE, or from the command line with `gradle bootRun`),
+and then make a request to the application like the following:
 ```
 http://localhost:8080/endpoint?query=IBM+Cloud
 ```
+
+This should display a simple text list of the titles for the first 10 articles
+matching your query.
+
+Thats it!
