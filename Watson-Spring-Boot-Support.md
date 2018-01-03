@@ -17,13 +17,13 @@ All you need to do is:
     <dependency>
       <groupId>com.ibm.watson.developer_cloud</groupId>
       <artifactId>spring-boot-starter</artifactId>
-      <version>4.1.1</version>
+      <version>4.2.1</version>
     </dependency>
     ```
 
     or in your gradle `build.gradle`, in the dependencies stanza, add
     ```
-    compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.1.1'
+    compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.2.1'
     ```
 
 2. Add your Watson service(s) credentials and version info to your application
@@ -96,7 +96,7 @@ But let's keep going and integrate our Watson service.
 Following the steps above, let's integrate the Watson Discovery service into
 our application.  First we add the dependency into our `build.gradle`.
 ```java
-compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.1.1'
+compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.2.1'
 ```
 
 Next we open up the `src/main/resources/application.properties` file,
