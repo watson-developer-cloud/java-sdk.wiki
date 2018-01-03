@@ -64,11 +64,15 @@ then add a Watson service into it using the steps above.
 
 We'll use the [Spring Boot Initializr](https://start.spring.io)
 to create the base application.
-You can choose either a maven or gradle project -- let's choose gradle.
-Using the simple interface, we'll specify a description artifact name,
-`watson-spring-demo`, and `Web` for dependencies and hit `generate`.
+You can choose either a maven or gradle project.
+Using the simple interface, we'll choose:
 
-Now unzip the code for the generated project:
+- Generate a `gradle` project,
+- artifact name `watson-spring-demo`, and
+- dependencies `Web`.
+
+Then we click `generate` to download the project zip
+and unzip it into our projects directory.
 ```
 unzip ~/Downloads/watson-spring-demo.zip
 ```
