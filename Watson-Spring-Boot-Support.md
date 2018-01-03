@@ -93,15 +93,28 @@ String endpoint() {
 Now we could run this and hit this endpoint, and it would respond with string shown.
 But let's keep going and integrate our Watson service.
 
-Following the steps above, let's integrate the Watson Discovery service into
-our application.  First we add the dependency into our `build.gradle`.
+Following the steps above, let's integrate the [IBM Watson&trade; Discovery Service][watson-discovery]
+service into our application.
+The Discovery Service is a cognitive search and content analytics engine
+that supports natural language queries of structured and unstructured data.
+
+[watson-discovery]: https://www.ibm.com/watson/services/discovery/
+
+First we add the dependency into our `build.gradle`.
 ```java
 compile 'com.ibm.watson.developer_cloud:spring-boot-starter:4.2.1'
 ```
 
 Next we open up the `src/main/resources/application.properties` file,
 which is initially empty, and add the properties for our instance of the
-Discovery service.  
+Discovery service.
+You can easily create an "Lite" (free) instance of Discovery from the
+[IBM Cloud console](https://console.bluemix.net/).
+
+You can get the credentials for your instance of Discovery from the IBM Cloud console
+by navigating to the service and selecting "Credentials" from the left pane.
+If no credentials are listed, click the "New Credential" button to create a set of credentials.
+Then click on the "view credentials" twistie to reveal the service credentials.
 
 ```java
 watson.discovery.url=https://gateway.watsonplatform.net/discovery/api
@@ -109,10 +122,6 @@ watson.discovery.username=<Discovery username>
 watson.discovery.password=<Discovery password>
 watson.discovery.versionDate=2017-12-28
 ```
-
-You can get the credentials for your instance of Discovery from the IBM Cloud console
-by navigating to the service and selecting "Credentials" from the left pane,
-then click on the "view credentials" twistie.
 
 Finally, we add an autowired instance of the Discovery service to our app.
 
