@@ -1,3 +1,101 @@
+## Version 5.0.0
+
+_2018-03-07_
+
+### General
+- Change: Remove version date constants from service classes
+- Change: Remove setters for various models where they should not be necessary
+
+### Conversation
+- New: `append` parameter added to `updateWorkspace()`
+- New: `nodesVisitedDetails` parameter added to `message()`
+- New: `CaptureGroup` model
+- New: `DialogNodeVisitedDetails` model
+- New: Add behavior constants to `DialogNodeNextStep`: `get_user_input`, `skip_user_input`, `reprompt`, `skip_slot`, `skip_all_slots`
+- New: `includeAudit` parameter added to the following methods: `getWorkspace()`, `listWorkspaces()`, `getIntent()`, `listIntents()`, `getExample()`, `listExamples()`, `getEntity()`, `listEntities()`, `getValue()`, `listValues()`, `getSynonym()`, `listSynonyms()`, `getDialogNode()`, `listDialogNodes()`, `getCounterexample()`, `listCounterexamples()`
+
+### Discovery
+- New: `createExpansions()` method added, along with the associated `CreateExpansionsOptions` model
+- New: `deleteExpansions()` method added, along with the associated `DeleteExpansionsOptions` model
+- New: `listExpansions()` method added, along with the associated `ListExpansionsOptions` model
+- New: `Expansion` and `Expansions` models
+- Change: `pt-br` language in `CreateCollectionOptions` changed to `pt`
+- New: `model` property added to `EnrichmentOptions` model
+- Change: Builder removed in `NluEnrichmentRelations` model
+- New: `similar`, `similarDocumentIds`, and `similarFields` parameters added to `federatedQuery()`, `federatedQueryNotices()`, `query()`, and `queryNotices()`
+
+### Natural Language Classifier
+- Change: `id` property in `Classification` model renamed to `classifierId`
+- Change: `name` property in `ClassifiedClass` model renamed to `className`
+- Change: `id` property in `Classifier` model renamed to `classifierId`
+- Change: Rename `Classifiers` model to `ClassifierList`
+
+Overall, all method signatures have changes with the introduction of `Options` models. The experience should now be the same as other services
+
+### Natural Language Understanding
+- Change: `DBpediaResource` model removed
+- Change: `ErrorResponse` model removed
+- Change: `FeaturesResults` model removed
+- Change: `InlineResponse200` model removed
+- Change: `LinkedDataResult` model removed
+- Change: `Parameters` model removed
+- Change: `FeaturesResults` model removed
+
+The above models were not used anyway and were erroneously added to the SDK before.
+
+### Speech to Text
+- Change: `createCustomization()` renamed to `createLanguageModel()`
+- Change: `createRecognitionJob()` renamed to `createJob()`
+- Change: `deleteCustomization()` renamed to `deleteLanguageModel()`
+- Change: `deleteRecognitionJob()` renamed to `deleteJob()`
+- Change: `getCorpora()` renamed to `listCorpora()`
+- Change: `getCustomization()` renamed to `getLanguageModel()`
+- Change: `getCustomizations()` renamed to `listLanguageModels()`
+- Change: `getModels()` renamed to `listModels()`
+- Change: `getRecognitionJob()` renamed to `checkJob()`
+- Change: `getRecognitionJobs()` renamed to `checkJobs()`
+- Change: `getRecognizeStatus()` renamed to `getSessionStatus()`
+- Change: `getWords()` renamed to `listWords()`
+- Change: `resetCustomization()` renamed to `resetLanguageModel()`
+- Change: `trainCustomization()` renamed to `trainLanguageModel()`
+- New: `upgradeLanguageModel()` method added, along with the associated `UpgradeLanguageModelOptions` model
+- New: `unregisterCallback()` method added, along with the associated `UnregisterCallbackOptions` model
+- New: `createAcousticModel()` method added, along with the associated `CreateAcousticModelOptions` model
+- New: `deleteAcousticModel()` method added, along with the associated `DeleteAcousticModelOptions` model
+- New: `getAcousticModel()` method added, along with the associated `GetAcousticModelOptions` model
+- New: `listAcousticModels()` method added, along with the associated `ListAcousticModelsOptions` model
+- New: `resetAcousticModel()` method added, along with the associated `ResetAcousticModelOptions` model
+- New: `trainAcousticModel()` method added, along with the associated `TrainAcousticModelOptions` model
+- New: `upgradeAcousticModel()` method added, along with the associated `UpgradeAcousticModelOptions` model
+- New: `addAudio()` method added, along with the associated `AddAudioOptions` model
+- New: `deleteAudio()` method added, along with the associated `DeleteAudioOptions` model
+- New: `getAudio()` method added, along with the associated `GetAudioOptions` model
+- New: `listAudio()` method added, along with the associated `ListAudioOptions` model
+
+Overall, all method signatures have changes with the introduction of `Options` models. The experience should now be the same as other services
+
+### Text to Speech
+- Change: `getVoices()` renamed to `listVoices()`
+- Change: `createCustomVoiceModel()` renamed to `createVoiceModel()`
+- Change: `updateCustomVoiceModel()` renamed to `updateVoiceModel()`
+- Change: `getCustomVoiceModels()` renamed to `listVoiceModels()`
+- Change: `getCustomVoiceModel()` renamed to `getVoiceModel()`
+- Change: `createCustomVoiceModel()` renamed to `createVoiceModel()`
+- Change: `deleteCustomVoiceModel()` renamed to `deleteVoiceModel()`
+- Change: `getWords()` renamed to `listWords()`
+- Change: Can no longer use `getVoiceModel()` by passing in the model you want
+
+Overall, all method signatures have changes with the introduction of `Options` models. The experience should now be the same as other services
+
+### Tone Analyzer
+- Change: `utteranceId` property in `UtteranceAnalysis` model changed from a `String` type to `Long`
+
+### Visual Recognition
+- New: `retrained` property added to `Classifier` model
+- New: `code` property added to `ErrorInfo` model
+- Change: `parameters` property of the `ClassifyOptions` model replaced with the following properties: `url`, `threshold`, `owners`, and `classifierIds`
+- Change: `parameters` property of the `DetectFacesOptions` model replaced with `url`
+
 ## Version 4.2.1
 
 _2017-12-15_
