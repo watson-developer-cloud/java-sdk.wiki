@@ -5,6 +5,7 @@ _2018-03-07_
 ### General
 - Change: Remove version date constants from service classes
 - Change: Remove setters for various models where they should not be necessary
+- Fix: Resolve `SSLHandshakeException`s when calling the Visual Recognition service with the Oracle JDK 7
 
 ### Conversation
 - New: `append` parameter added to `updateWorkspace()`
