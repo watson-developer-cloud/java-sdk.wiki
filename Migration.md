@@ -1,3 +1,33 @@
+# Java v5.0.0 Release Migration Guide:
+This guide will help you migrate from version 4.2.1 to version 5.0.0 of the Java SDK by highlighting the major changes.
+
+The services that this guide will cover are: **Natural Language Classifier**, **Speech to Text**, and **Text to Speech**. The other services should have very few, if any, breaking changes, and the [changelog](changelog url) should suffice in terms of making necessary changes.
+
+### Method Name Changes
+With the 5.0.0 release, the three services specified above are now being programmatically generated, so the changes seen in this release should mirror those seen in the rest of the services in the [4.0.0 release](4.0.0 migration guide).
+
+One of these changes is that most method names for Natural Language Classifier, Speech to Text, and Text to Speech have been changed. The new names can be found in the [changelog](changelog url).
+
+### Options Models
+The other major change is the prevalent use of `Options` models. The new service methods (with the exception of `recognizeUsingWebSocket()`) in Speech to Text) accept a single `Options` model. This model is built using the `Builder` pattern and accepts the parameters that would've been passed in the 4.2.1 version of the SDK, plus whatever new ones have been added.
+
+Here's an example of calling the `recognize()` method in Speech to Text:
+
+```java
+SpeechToText service = new SpeechToText();
+service.setUsernameAndPassword(<username>, <password>);
+
+File audio = new File("resources/audio.wav");
+RecognizeOptions options = new RecognizeOptions.Builder()
+  .audio(audio)
+  .contentType(RecognizeOptions.ContentType.AUDIO_WAV)
+  .smartFormatting(true)
+  .build();
+SpeechRecognitionResults results = service.recognize(options).execute();
+```
+
+Again, this pattern should be familiar to anyone using the SDK since the version 4.0.0 release, and now the experience is consistent across all services. All tests have been updated as well and can be used as extra guidance on how to use the new methods/models.
+
 # Java 4.0 Release Migration Guide:
 This guide will highlight the major changes in the SDK and how to update your code accordingly. **All changes in this guide are breaking changes unless otherwise specified.**
 
