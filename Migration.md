@@ -1,10 +1,10 @@
-# Java v5.0.0 Release Migration Guide:
-This guide will help you migrate from version 4.2.1 to version 5.0.0 of the Java SDK by highlighting the major changes.
+# Java v5.0.1 Release Migration Guide:
+This guide will help you migrate from version 4.2.1 to version 5.0.1 of the Java SDK by highlighting the major changes.
 
 The services that this guide will cover are: **Natural Language Classifier**, **Speech to Text**, and **Text to Speech**. The other services should have very few, if any, breaking changes, and the [changelog](changelog url) should suffice in terms of making necessary changes.
 
 ### Method Name Changes
-With the 5.0.0 release, the three services specified above are now being programmatically generated, so the changes seen in this release should mirror those seen in the rest of the services in the [4.0.0 release](4.0.0 migration guide).
+With the 5.0.1 release, the three services specified above are now being programmatically generated, so the changes seen in this release should mirror those seen in the rest of the services in the [4.0.0 release](4.0.0 migration guide).
 
 One of these changes is that most method names for Natural Language Classifier, Speech to Text, and Text to Speech have been changed. The new names can be found in the [changelog](changelog url).
 
