@@ -1,12 +1,12 @@
 # Java v5.0.1 Release Migration Guide:
 This guide will help you migrate from version 4.2.1 to version 5.0.1 of the Java SDK by highlighting the major changes.
 
-The services that this guide will cover are: **Natural Language Classifier**, **Speech to Text**, and **Text to Speech**. The other services should have very few, if any, breaking changes, and the [changelog](changelog url) should suffice in terms of making necessary changes.
+The services that this guide will cover are: **Natural Language Classifier**, **Speech to Text**, and **Text to Speech**. The other services should have very few, if any, breaking changes, and the [changelog](https://github.com/watson-developer-cloud/java-sdk/wiki/Changelog) should suffice in terms of making necessary changes.
 
 ### Method Name Changes
-With the 5.0.1 release, the three services specified above are now being programmatically generated, so the changes seen in this release should mirror those seen in the rest of the services in the [4.0.0 release](4.0.0 migration guide).
+With the 5.0.1 release, the three services specified above are now being programmatically generated, so the changes seen in this release should mirror those seen in the rest of the services in the [4.0.0 release](https://github.com/watson-developer-cloud/java-sdk/wiki/Migration#java-40-release-migration-guide).
 
-One of these changes is that most method names for Natural Language Classifier, Speech to Text, and Text to Speech have been changed. The new names can be found in the [changelog](changelog url).
+One of these changes is that most method names for Natural Language Classifier, Speech to Text, and Text to Speech have been changed. The new names can be found in the [changelog](https://github.com/watson-developer-cloud/java-sdk/wiki/Changelog).
 
 ### Options Models
 The other major change is the prevalent use of `Options` models. The new service methods (with the exception of `recognizeUsingWebSocket()`) in Speech to Text) accept a single `Options` model. This model is built using the `Builder` pattern and accepts the parameters that would've been passed in the 4.2.1 version of the SDK, plus whatever new ones have been added.
