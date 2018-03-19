@@ -1,3 +1,10 @@
+## Version 5.1.1
+
+_2018-03-19_
+
+- Fix: The Watson Assistant service is now available in the JAR file or Maven/Gradle dependencies
+- Fix: URLs are now properly encoded before being sent to the Watson services
+
 ## Version 5.1.0
 
 _2018-03-15_
