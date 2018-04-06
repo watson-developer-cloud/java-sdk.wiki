@@ -1,3 +1,18 @@
+## Version 5.2.0
+
+_2018-04-05_
+
+### General
+- Fix: Documentation and examples updated to reflect current state of SDK
+
+### Natural Language Classifier
+- New: `classifyCollection()` method added
+
+### Visual Recognition
+- New: `getCoreMlModel()` method added
+- Change: `DetectFacesBetaOptions`, `FaceFaceLocation`, and `FaceIdentity` models removed
+- Change: `identity` property removed from `Face` model
+
 ## Version 5.1.1
 
 _2018-03-19_
