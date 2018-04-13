@@ -1,3 +1,27 @@
+## Version 5.3.0
+
+_2018-04-13_
+
+### General (See main README for instructions)
+- New: Ability to send custom headers in requests
+- New: Ability to read response headers
+
+### Discovery
+- Fix: Use of unsupported query aggregations no longer throws `StackOverflowError`
+- New: Support for remaining query aggregations added (`filter`, `nested`, `timeslice`, `top_hits`, `unique_count`)
+- New: `evidenceCount` property added to `queryEntities()` and `queryRelations()` methods
+- New: `segment` property added to `Conversions` model
+- Change: `entities` property of the `QueryEntitiesResponse` model changed from type `QueryEntitiesEntity` to `QueryEntitiesResponseItem`
+- New: `QueryEntitiesResponseItem` model added
+- New: `QueryEvidence` model added
+- New: `QueryEvidenceEntity` model added
+- New: `FileType` enum as well as `code`, `filename`, `fileType`, `sha1`, and `notices` properties added to the `QueryNoticesResult` model
+- New: `evidence` property added to `QueryRelationsRelationship` model
+- New: `SegmentSettings` model added
+
+### Speech to Text
+- Fix: Bug in microphone example of Speech to Text README
+
 ## Version 5.2.0
 
 _2018-04-05_
