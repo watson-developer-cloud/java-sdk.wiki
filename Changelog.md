@@ -1,3 +1,20 @@
+## Version 5.4.0
+
+_2018-04-23_
+
+### General (see main README for instructions)
+- New: Add support for authentication through IAM
+
+### Assistant
+- New: `conditions` property added to `DialogNodeVisitedDetails` model
+
+### Conversation
+- New: `DialogNode` adds `digressIn`, `digressOut`, and `digressOutSlots` properties
+- New: `conditions` property added to `DialogNodeVisitedDetails` model
+
+### Speech to Text
+- New: `ko-KR_BroadbandModel` and `ko-KR_NarrowbandModel` added as constants in `GetModelOptions` model
+
 ## Version 5.3.0
 
 _2018-04-13_
