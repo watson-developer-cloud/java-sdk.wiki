@@ -1,3 +1,25 @@
+## Version 5.5.0
+
+_2018-05-18_
+
+### General
+- New: Report showing API difference between last and newest release (@chohanbin)
+
+### Assistant
+- New: `deleteUserData()` method added, along with associated options model
+- New: `DIGRESSION_RETURN_PROMPT` constant added to `CreateDialogNode`, `CreateDialogNodeOptions`, `DialogNode`, `UpdateDialogNodeOptions` models
+
+### Conversation
+- New: `deleteUserData()` method added, along with associated options model
+- New: `DIGRESSION_RETURN_PROMPT` constant added to `CreateDialogNode`, `CreateDialogNodeOptions`, `DialogNode`, `UpdateDialogNodeOptions` models
+
+### Discovery
+- New: `deleteUserData()` method added, along with associated options model
+
+### Speech to Text
+- New: `BaseModelName` constants added to `CreateAcousticModelOptions`, `CreateLanguageModelOptions` model
+
+
 ## Version 5.4.0
 
 _2018-04-23_
