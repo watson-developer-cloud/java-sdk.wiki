@@ -1,3 +1,26 @@
+## Version 6.0.0
+
+_2018-05-30_
+
+### Assistant/Conversation
+- `cursor` property in `LogPagination` model replaced with `nextCursor`
+- `cursor` property in `Pagination` model replaced with `refreshCursor` and `nextCursor`
+
+### Personality Insights
+- `getProfileAsCSV` method renamed to `profileAsCsv`
+- `profileAsCsv` return type changed from `String` to `InputStream`
+
+### Speech to Text
+- `version` property in `CreateJobOptions` and `RecognizeOptions` renamed to `baseModelVersion`
+- `deleteUserData()` method added, along with associated options model
+
+### Text to Speech
+- `deleteUserData()` method added, along with associated options model
+
+### Visual Recognition
+- `deleteUserData()` method added, along with associated options model
+
+
 ## Version 5.5.0
 
 _2018-05-18_
