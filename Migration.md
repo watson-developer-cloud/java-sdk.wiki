@@ -1,3 +1,26 @@
+# Java v6.0.0 Release Migration Guide:
+This guide will help you migrate from version 5.5.0 to version 6.0.0 of the Java SDK.
+
+There weren't many breaking changes in this release, and the ones that were made were mostly parameter deletions/renames, which can be seen in the [changelog](https://github.com/watson-developer-cloud/java-sdk/wiki/Changelog).
+
+The main change that might be tricky is the old `getProfileAsCSV()` method in the Personality Insights service. This has been renamed to `profileAsCsv()` and now returns an `InputStream` as opposed to a `String`.
+
+If you need to update your code to fit this new method and would like to keep a `String` value, you can do the following with Google's [Guava](https://github.com/google/guava) library:
+
+```java
+InputStream result = service.profileAsCsv(options, true).execute();
+String profileString = CharStreams.toString(new InputStreamReader(result, "UTF-8"));
+```
+
+or this with Apache's [Commons IO](https://commons.apache.org/proper/commons-io/) library:
+
+```java
+InputStream result = service.profileAsCsv(options, true).execute();
+String profileString = IOUtils.toString(result, "UTF-8");
+```
+
+There are many other options, but the above should be easy fixes.
+
 # Java v5.0.1 Release Migration Guide:
 This guide will help you migrate from version 4.2.1 to version 5.0.1 of the Java SDK by highlighting the major changes.
 
