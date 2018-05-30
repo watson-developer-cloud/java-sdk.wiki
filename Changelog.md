@@ -2,6 +2,9 @@
 
 _2018-05-30_
 
+### General
+- Default IAM authentication URL changed from `https://iam.ng.bluemix.net/identity/token` to `https://iam.bluemix.net/identity/token`
+
 ### Assistant/Conversation
 - `cursor` property in `LogPagination` model replaced with `nextCursor`
 - `cursor` property in `Pagination` model replaced with `refreshCursor` and `nextCursor`
