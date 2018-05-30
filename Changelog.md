@@ -18,6 +18,7 @@ _2018-05-30_
 - `deleteUserData()` method added, along with associated options model
 
 ### Visual Recognition
+- Old service instances work properly again without having to explicitly set the endpoint
 - `deleteUserData()` method added, along with associated options model
 
 
