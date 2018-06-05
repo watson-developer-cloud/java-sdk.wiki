@@ -11,7 +11,6 @@ For anyone who might need to generate and release the Java SDK in the future, he
 - [ ] Update the changelog in the wiki
   - [ ] Also update the migration guide for a major release
 - [ ] Create a PR for the new release
-- [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to `master`
 - [ ] Follow instructions in `RELEASE.md` to push the code to Maven
