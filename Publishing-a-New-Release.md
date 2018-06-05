@@ -1,6 +1,6 @@
-For anyone who might need to generate and release the Java SDK in the future, here are some notes on the necessary steps:
+For anyone who might need to generate and release the Java SDK in the future, here are some notes on the necessary steps from start to finish:
 
-Some things that need to be done, roughly in the order they should happen:
+Things that need to be done, roughly in the order they should happen:
 
 - [ ] Regenerate the SDK for all the services.
   - [ ] Note the git hash of the API definitions version used
