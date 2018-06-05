@@ -18,4 +18,4 @@ For anyone who might need to generate and release the Java SDK in the future, he
   - [ ] Link changelog wiki entry
   - [ ] Also link migration guide wiki entry if it's been updated
 - [ ] Publish the release.
-
+- [ ] Merge `master` into `develop`
