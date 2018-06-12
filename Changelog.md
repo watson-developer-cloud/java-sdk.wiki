@@ -1,3 +1,10 @@
+## Version 6.1.0
+
+_2018-06-12_
+
+### Language Translator
+- Language Translator v3 released! This can be accessed in the new `com.ibm.watson.developer_cloud.language_translator.v3` package.
+
 ## Version 6.0.0
 
 _2018-05-30_
