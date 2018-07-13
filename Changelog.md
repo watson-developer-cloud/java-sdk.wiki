@@ -1,3 +1,12 @@
+## Version 6.2.0
+
+_2018-07-12_
+
+### Discovery
+- `createCredentials()`, `deleteCredentials()`, `getCredentials()`, `listCredentials()`, and `updateCredentials()` methods added
+- `passages`, `passages.fields`, `passages.count`, and `passages.characters fields added to `federatedQuery()`
+- Added `source` field to `createConfiguration()` and `updateConfiguration()`
+
 ## Version 6.1.0
 
 _2018-06-12_
