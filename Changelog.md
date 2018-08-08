@@ -1,3 +1,36 @@
+## Version 6.3.1
+
+_2018-08-07_
+
+### Assistant
+- Add `systemSettings` parameter to `CreateWorkspaceOptions` and `UpdateWorkspaceOptions`
+- Add `mentions` property to `CreateExampleOptions` and `UpdateExampleOptions`
+- Add `listMentions()` method
+- Add `userLabel` property to `CreateDialogNodeOptions` and `UpdateDialogNodeOptions`
+- Add `systemSettings` property to `Workspace` and `WorkspaceExport`
+- Change `output` property of `CreateDialogNode` and `DialogNode` to `DialogNodeOutput` type
+- Add `generic` property to `OutputData`
+- Add `mentions` property to `CreateExample` and `Example`
+- Add `ListMentionsOptions` model
+
+
+### Conversation
+- Add `systemSettings` parameter to `CreateWorkspaceOptions` and `UpdateWorkspaceOptions`
+- Add `mentions` property to `CreateExampleOptions` and `UpdateExampleOptions`
+- Add `listMentions()` method
+- Add `userLabel` property to `CreateDialogNodeOptions` and `UpdateDialogNodeOptions`
+- Add `systemSettings` property to `Workspace` and `WorkspaceExport`
+- Change `output` property of `CreateDialogNode` and `DialogNode` to `DialogNodeOutput` type
+- Add `generic` property to `OutputData`
+- Add `mentions` property to `CreateExample` and `Example`
+- Add `ListMentionsOptions` model
+
+### Discovery
+- Use correct param name for `returnFields` in `federatedQuery()`, `federatedQueryNotices()`
+- Add `loggingOptOut` property to `QueryOptions`
+- Add `language` property to `EnrichmentOptions`
+- Add `NL` language constant to `CreateCollectionOptions`
+
 ## Version 6.2.0
 
 _2018-07-12_
