@@ -1,3 +1,10 @@
+## Version 6.4.0
+
+_2018-08-15_
+
+### Discovery
+- Add `createEvent()`, `getMetricsEventRate()`, `getMetricsQuery()`, `getMetricsQueryEvent()`, `getMetricsQueryNoResults()`, `getMetricsQueryTokenEvent()`, and `queryLog()` methods
+
 ## Version 6.3.1
 
 _2018-08-07_
