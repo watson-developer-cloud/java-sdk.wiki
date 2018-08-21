@@ -1,3 +1,11 @@
+## Version 6.5.0
+
+_2018-08-21_
+
+### Speech to Text
+- Add support for large number (at least 20) of concurrent WebSocket connections. The previous limit was 5.
+- Re-add support for `interimResults` parameter when using `recognizeUsingWebSocket()`. This was accidentally removed in release v6.4.0.
+
 ## Version 6.4.0
 
 _2018-08-15_
