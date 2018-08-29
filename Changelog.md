@@ -1,3 +1,10 @@
+## Version 6.5.1
+
+_2018-08-29_
+
+### Speech to Text
+- Fix issue with unwanted characters being uploaded with the `addCorpus()` method
+
 ## Version 6.5.0
 
 _2018-08-21_
