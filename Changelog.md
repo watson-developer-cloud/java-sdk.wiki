@@ -1,3 +1,17 @@
+## Version 6.6.0
+
+_2018-09-12
+
+### Assistant
+- `actions` property added to `MessageResponse` and `OutputData`
+
+### Conversation
+- `actions` property added to `MessageResponse`
+
+### Speech to Text
+- `de-DE_BroadbandModel` enum added to `CreateAcousticModelOptions`, `CreateJobOptions`, and `GetModelOptions`
+- `de-DE_BroadbandModel`, `pt-BR_BroadbandModel`, and `pt-BR_NarrowbandModel` enums added to `CreateLanguageModelOptions`
+
 ## Version 6.5.1
 
 _2018-08-29_
