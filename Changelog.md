@@ -5,8 +5,6 @@ _2018-09-23_
 ### General
 - Initial release of Assistant v2 🎉
 - `configureClient()` method added to allow for configuration of the HTTP client - see README for details
-### Assistant v2 🎉
-- Initial release of the new version!
 
 ## Version 6.6.0
 
