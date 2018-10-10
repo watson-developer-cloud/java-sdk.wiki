@@ -1,3 +1,23 @@
+## Version 6.8.0
+
+_2018-10-10_
+
+### Conversation
+- This service is now **officially deprecated** and will be removed in the next major release. Users should migrate to either Assistant v1 (for matching functionality) or v2.
+
+### Discovery
+- LT size enum added to `CreateEnvironmentOptions`
+- `Status` and `Size` enums, as well as `requestedSize` and `searchStatus` properties, added to `Environment`
+- `bias` and `loggingOptOut` properties added to `FederatedQueryOptions`
+- `collectionIds` and `bias` properties added to `QueryOptions`
+- `SearchStatus` model added
+- `size` property and enum added to `UpdateEnvironmentOptions`
+- `federatedQuery()` and `query()` methods changed to `POST` requests
+  - Along with the above change, some parameters have been changed from type `List<String>` to `String`, with multiple values separated by commas. Backwards-compatible methods have been added for now, but the old methods are deprecated and will be removed in the next major release.
+
+### Visual Recognition
+- Authentication using the basic `apikey` is now **officially deprecated** and will be removed in the next major release. Visual Recognition service instances should now be authenticated strictly using the `IamOptions` class.
+
 ## Version 6.7.0
 
 _2018-09-23_
