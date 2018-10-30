@@ -1,3 +1,24 @@
+## Version 6.9.0
+
+_2018-10-30_ 🎃
+
+### Assistant v1
+- `CLOUD_FUNCTION` and `WEB_ACTION` enums added to `DialogNodeAction`
+
+### Assistant v2
+- `CLOUD_FUNCTION` and `WEB_ACTION` enums added to `DialogNodeAction`
+
+### Discovery
+- `createTokenizationDictionary()`, `getTokenizationDictionaryStatus()`, and `deleteTokenizationDictionary()` methods added, along with any associated models
+  - **Note:** This feature is currently only supported for Japanese-language collections. See [here](https://console.bluemix.net/docs/services/discovery/using.html#custom-tokenization-dictionaries) for full details.
+
+### Tone Analyzer
+- `ToneId` enums added to `ToneChatScore`
+
+### Speech to Text
+- `languageCustomizationId` parameter added as replacement for `customizationId` in `CreateJobOptions` and `RecognizeOptions`
+  - `customizationId` will be supported until the next major release, but is now considered deprecated
+
 ## Version 6.8.0
 
 _2018-10-10_
