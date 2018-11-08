@@ -1,3 +1,10 @@
+## Version 6.9.1
+
+_2018-11-08_
+
+### General
+- Fixed issue with `HttpConfigOptions` where options wouldn't be applied on the first HTTP call
+
 ## Version 6.9.0
 
 _2018-10-30_ 🎃
