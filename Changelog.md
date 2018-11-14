@@ -1,3 +1,11 @@
+## Version 6.9.2
+
+_2018-11-14_
+
+## Speech to Text
+- Fixed issue where `interimResults` wasn't being sent to the service
+- Fixed issue with using `recognizeUsingWebSocket()` with large files
+
 ## Version 6.9.1
 
 _2018-11-08_
