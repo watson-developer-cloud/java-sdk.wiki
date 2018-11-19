@@ -1,3 +1,14 @@
+## Version 6.9.3
+
+_2018-11-19_
+
+## Discovery
+- Add missing `NluEnrichmentConcepts` model
+
+## Speech to Text
+- Make `contentType` optional in `createJob()` and `recognize()`
+- Fix `languageCustomizationId` value in `SpeechToTextWebSocketListener`
+
 ## Version 6.9.2
 
 _2018-11-14_
