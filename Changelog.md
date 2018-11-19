@@ -3,6 +3,7 @@
 _2018-11-19_
 
 ## Discovery
+- Fix spelling of `spellingLocations` property in `NluEnrichmentEntities`
 - Add missing `NluEnrichmentConcepts` model
 
 ## Speech to Text
