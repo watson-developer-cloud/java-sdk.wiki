@@ -1,3 +1,23 @@
+## Version 6.10.0
+
+_2018-12-08_
+
+# New service
+The [Compare and Comply](https://github.com/watson-developer-cloud/java-sdk/tree/master/compare-comply) service has been added to the SDK! You can read more details about the service [here](https://cloud.ibm.com/docs/services/compare-comply/index.html#about).
+
+## Assistant v1
+- Add `MessageContextMetadata` model
+- Add `sort` as parameter for `getWorkspace()`
+
+## Discovery
+- Add `NluEnrichmentConcepts` model
+- Add `RetrievalDetails` model
+
+## Natural Language Understanding
+Add `count` prop to `KeywordsResult`
+Add `workspaceId`, `version`, `versionDescription`, and `created` props to `Model`
+Add `limit` prop to `CategoriesOptions`
+
 ## Version 6.9.3
 
 _2018-11-19_
