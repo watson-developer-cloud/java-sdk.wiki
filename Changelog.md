@@ -9,7 +9,7 @@ _2018-12-11_
 
 _2018-12-08_
 
-# New service
+## New service
 The [Compare and Comply](https://github.com/watson-developer-cloud/java-sdk/tree/master/compare-comply) service has been added to the SDK! You can read more details about the service [here](https://cloud.ibm.com/docs/services/compare-comply/index.html#about).
 
 ## Assistant v1
