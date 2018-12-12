@@ -1,3 +1,10 @@
+## Version 6.11.0
+
+_2018-12-11_
+
+## Text to Speech
+- Add `synthesizeUsingWebSocket()` method 🔌. You can see an example [here](https://github.com/watson-developer-cloud/java-sdk/tree/master/text-to-speech#usage-with-websockets).
+
 ## Version 6.10.0
 
 _2018-12-08_
