@@ -1,3 +1,13 @@
+## Version 6.11.1
+
+_2018-12-20_ 🎅
+
+## General
+- Fixed issue breaking file uploading while on logging mode `ALL`
+
+## Assistant v2
+- Response in the `MessageResponse` model is no longer truncated unnecessarily
+
 ## Version 6.11.0
 
 _2018-12-11_
