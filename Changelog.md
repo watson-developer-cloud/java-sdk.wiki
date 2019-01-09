@@ -1,3 +1,10 @@
+## Version 6.11.2
+
+_2019-01-09_
+
+## General
+- Added more helpful exceptions to be thrown when using credential values starting or ending in {} or ""
+
 ## Version 6.11.1
 
 _2018-12-20_ 🎅
