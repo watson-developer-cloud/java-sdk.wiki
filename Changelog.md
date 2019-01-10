@@ -1,3 +1,10 @@
+## Version 6.11.3
+
+_2019-01-10_
+
+## Assistant v1
+- Added missing `disabled` field to `DialogNode` model
+
 ## Version 6.11.2
 
 _2019-01-09_
