@@ -1,3 +1,26 @@
+## Version 6.12.0
+
+_2019-01-16_
+
+## Assistant v2
+- Added `MessageContextSkill` model
+- Fix `MessageOutput` class definition
+
+## Discovery
+- Added stopword list methods: `createStopwordList()` and `deleteStopwordList()`
+- Added gateway methods: `createGateway()`, `getGateway()`, `listGateways()`, and `deleteGateway()`
+- Added `SourceOptionsWebCrawl` method
+- Added `urls` property to `SourceOptions`
+- Added `gatewayId`, `sourceVersion`, `webApplicationUrl`, and `domain` properties to `CredentialDetails`
+
+## Speech to Text
+- Added grammar methods: `addGrammar()`, `getGrammar()`, `listGrammars()`, and `deleteGrammar()`
+- Added `grammarName` and `redaction` properties to `RecognizeOptions`
+
+## Visual Recognition
+- Added `acceptLanguage` parameter to `detectFaces()`
+- Added `genderLabel` property to `FaceGender`
+
 ## Version 6.11.3
 
 _2019-01-10_
