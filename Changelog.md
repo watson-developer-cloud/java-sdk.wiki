@@ -1,3 +1,10 @@
+## Version 6.13.0
+
+_2019-01-16_
+
+## General
+- 🔏 Credentials can now be pulled from a file with integration on IBM Cloud! [See the README for details](https://github.com/watson-developer-cloud/java-sdk#credential-file-easier).
+
 ## Version 6.12.0
 
 _2019-01-16_
