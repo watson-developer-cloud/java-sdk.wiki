@@ -1,30 +1,37 @@
+## Version 6.13.1
+
+_2019-01-24_
+
+### General
+- Fix: Having VCAP services present no longer overrides trying to set the username and password on an individual service (thanks @amanoese!).
+
 ## Version 6.13.0
 
 _2019-01-16_
 
-## General
+### General
 - 🔏 Credentials can now be pulled from a file with integration on IBM Cloud! [See the README for details](https://github.com/watson-developer-cloud/java-sdk#credential-file-easier).
 
 ## Version 6.12.0
 
 _2019-01-16_
 
-## Assistant v2
+### Assistant v2
 - Added `MessageContextSkill` model
 - Fix `MessageOutput` class definition
 
-## Discovery
+### Discovery
 - Added stopword list methods: `createStopwordList()` and `deleteStopwordList()`
 - Added gateway methods: `createGateway()`, `getGateway()`, `listGateways()`, and `deleteGateway()`
 - Added `SourceOptionsWebCrawl` method
 - Added `urls` property to `SourceOptions`
 - Added `gatewayId`, `sourceVersion`, `webApplicationUrl`, and `domain` properties to `CredentialDetails`
 
-## Speech to Text
+### Speech to Text
 - Added grammar methods: `addGrammar()`, `getGrammar()`, `listGrammars()`, and `deleteGrammar()`
 - Added `grammarName` and `redaction` properties to `RecognizeOptions`
 
-## Visual Recognition
+### Visual Recognition
 - Added `acceptLanguage` parameter to `detectFaces()`
 - Added `genderLabel` property to `FaceGender`
 
@@ -32,49 +39,49 @@ _2019-01-16_
 
 _2019-01-10_
 
-## Assistant v1
+### Assistant v1
 - Added missing `disabled` field to `DialogNode` model
 
 ## Version 6.11.2
 
 _2019-01-09_
 
-## General
+### General
 - Added more helpful exceptions to be thrown when using credential values starting or ending in {} or ""
 
 ## Version 6.11.1
 
 _2018-12-20_ 🎅
 
-## General
+### General
 - Fixed issue breaking file uploading while on logging mode `ALL`
 
-## Assistant v2
+### Assistant v2
 - Response in the `MessageResponse` model is no longer truncated unnecessarily
 
 ## Version 6.11.0
 
 _2018-12-11_
 
-## Text to Speech
+### Text to Speech
 - Add `synthesizeUsingWebSocket()` method 🔌. You can see an example [here](https://github.com/watson-developer-cloud/java-sdk/tree/master/text-to-speech#usage-with-websockets).
 
 ## Version 6.10.0
 
 _2018-12-08_
 
-## New service
+### New service
 The [Compare and Comply](https://github.com/watson-developer-cloud/java-sdk/tree/master/compare-comply) service has been added to the SDK! You can read more details about the service [here](https://cloud.ibm.com/docs/services/compare-comply/index.html#about).
 
-## Assistant v1
+### Assistant v1
 - Add `MessageContextMetadata` model
 - Add `sort` as parameter for `getWorkspace()`
 
-## Discovery
+### Discovery
 - Add `NluEnrichmentConcepts` model
 - Add `RetrievalDetails` model
 
-## Natural Language Understanding
+### Natural Language Understanding
 Add `count` prop to `KeywordsResult`
 Add `workspaceId`, `version`, `versionDescription`, and `created` props to `Model`
 Add `limit` prop to `CategoriesOptions`
@@ -83,11 +90,11 @@ Add `limit` prop to `CategoriesOptions`
 
 _2018-11-19_
 
-## Discovery
+### Discovery
 - Fix spelling of `spellingLocations` property in `NluEnrichmentEntities`
 - Add missing `NluEnrichmentConcepts` model
 
-## Speech to Text
+### Speech to Text
 - Make `contentType` optional in `createJob()` and `recognize()`
 - Fix `languageCustomizationId` value in `SpeechToTextWebSocketListener`
 
@@ -95,7 +102,7 @@ _2018-11-19_
 
 _2018-11-14_
 
-## Speech to Text
+### Speech to Text
 - Fixed issue where `interimResults` wasn't being sent to the service
 - Fixed issue with using `recognizeUsingWebSocket()` with large files
 
