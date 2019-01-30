@@ -1,3 +1,10 @@
+## Version 6.13.2
+
+_2019-01-30_
+
+### Compare and Comply
+- Fix: Errors parsing the result of `classifyElements()` calls have been resolved.
+
 ## Version 6.13.1
 
 _2019-01-24_
