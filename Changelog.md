@@ -1,3 +1,22 @@
+## Version 6.14.0
+
+_2019-02-04_
+
+### Assistant v1
+- Fix: Remove unnecessary dynamic status from `MessageResponse` model
+
+### Compare and Comply
+- Feat: Add attributes property to `BodyCells` model
+- Feat: Add `ADDRESS` enum to `Attribute` model
+- Feat: Add `confidenceLevel` property to `ContractAmts`, `EffectiveDates`, and `TerminationDates` models
+- Feat: Add `importance` property to `Parties` model
+
+### Discovery
+- Feat: Add `getStopwordListStatus` method
+
+### Speech to Text
+- Feat: Add `force` parameter to `UpdateAcousticModelOptions`
+
 ## Version 6.13.2
 
 _2019-01-30_
